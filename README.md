@@ -1,6 +1,5 @@
 # Airbnb Data Analysis | Power BI
 ## Project Overview
-Airbnb Data Analysis using Power BI
 
 An interactive Power BI dashboard to analyse Airbnb listings, pricing trends, neighbourhood performance, and host characteristics.
 
@@ -15,7 +14,9 @@ This project includes both the ****dashboard** PDF** and the **Power BI file** (
 ### Access Project Files
 
 
-[https://drive.google.com/drive/folders/1ocWZ6nhkfINKYtK8fLLc5KXLtROXz0VC?usp=sharing]
+- [Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/1eyvCw7M0vIn4513NH5TsL2uBz7xi7Sxk/view?usp=sharing)
+- [View PDF Report](https://drive.google.com/file/d/1aOGUR98bcuzDVfPLxog5EW1Gxh9IC8q6/view?usp=sharing)
+
 
 ## Tools & Technologies
 - Power BI
